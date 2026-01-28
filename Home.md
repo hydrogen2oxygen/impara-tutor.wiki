@@ -3,6 +3,12 @@ Use local AI (Ollama) or paid services like OpenAI to assist you to learn a lang
 
 <img width="1320" alt="image" src="https://github.com/user-attachments/assets/b1434b00-9be4-47c8-8c89-c1d6db55fa14" />
 
+## Idea
+Similar to LingQ the students begins with reading.
+The student provides a text or the AI generates one according to a topic. Or the text is generated as a follow up to the provided text from the student.
+Unknown words are presented in a specific color.
+You can see a box where all previous lessons was 
+
 ## Features
 The student will be encouraged to use different forms of learning.
 
