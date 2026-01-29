@@ -7,7 +7,9 @@ Use local AI (Ollama) or paid services like OpenAI to assist you to learn a lang
 Similar to LingQ the students begins with reading.
 The student provides a text or the AI generates one according to a topic. Or the text is generated as a follow up to the provided text from the student.
 Unknown words are presented in a specific color.
-You can see a box where all previous lessons was 
+You can see a box where all previous lessons was done and how many of the new words was already exists in these lessons. So the student is able to switch to these specifically and continue to learn in the context of these words.
+
+The Tutor can follow different strategies from a range of possibilities.
 
 ## Features
 The student will be encouraged to use different forms of learning.
