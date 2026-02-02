@@ -12,4 +12,5 @@ It will use some AI features, but not necessarily a must, just an option.
 # Features
 - [OpenAI](https://platform.openai.com/docs/api-reference/introduction) connection if KEY is available
 - [LibreTranslate](https://github.com/LibreTranslate/LibreTranslate) local connection
+- Wiktionary open both translation in special view
 - ...
