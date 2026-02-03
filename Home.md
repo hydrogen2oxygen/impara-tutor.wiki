@@ -18,3 +18,22 @@ It will use some AI features, but not necessarily a must, just an option.
 - **READ** and mark unknown words. Levels (competely unknown, already seen once, familiar, know) can be marked by the user.
 - **WRITE**, repeat words and phrases, type in missing words, type complete phrases and percentage of wrong typed characters displays the success rate
 - **Google Translate** Open new Window with URL, example https://translate.google.com/?sl=ru&tl=de&text=беднякам&op=translate
+
+# Structure
+- Course has many texts, linked together like a tree, a main trunk and different branches (substories). The Course represent a main theme, therefore study a course helps to remain inside a bigger context.
+- A text has many sentences. Each text follows a smaller context.
+- Each sentence has words and a comment on its meaning and a translation. A sentence can have a picture, which displays the action or situation.
+- Each word has multiple translations, a picture, links, commentary.
+
+Consequently importing a text allows you to learn it inside the context of a course, following the flow of a story and substories. Completing a text stores a date and time, so you can if you want repeat the text after some time and see how easier it now to understand.
+
+Reading a sentence gives you the opportunity to mark single words as (1) COMPLETELY NEW, (2) RECOGNIZED, (3) GOOD, (4) LEARNED.
+
+Marking words has consequences. They receive points with time markers, so algorithms are able to identify difficult words.
+
+IF a difficult word is a very frequent word, according to Zipf's law, then the app helps you to learn it more frequently.
+
+HELPING to learn a word faster is done by embedding the word into branches of the story, into guess games more frequently, into typing and other modes for learning.
+
+Each word has characters, these allow us to give the student the possibility to write it or click the parts of the word, character by character, in order to learn it like a game.
+
