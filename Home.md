@@ -35,5 +35,14 @@ IF a difficult word is a very frequent word, according to Zipf's law, then the a
 
 HELPING to learn a word faster is done by embedding the word into branches of the story, into guess games more frequently, into typing and other modes for learning.
 
+The user can mark words himself as extremely difficult, if they are repeatedly forgotten and ask to force them to be repeated.
+
 Each word has characters, these allow us to give the student the possibility to write it or click the parts of the word, character by character, in order to learn it like a game.
 
+According to this structure the tables will be created.
+
+# Statistics
+- Study time today, this week, this month, last 3 months, last 6 months, 1 year, 2 years
+- ... many many details
+- Known Words and how many of them are inside the 2000 and 5000 and 10000 most common words of the language you learn
+- 
