@@ -17,4 +17,4 @@ It will use some AI features, but not necessarily a must, just an option.
 - **TREE STORY NODES**, each node has multiple texts, each node makes part of a nonlinear story tree
 - **READ** and mark unknown words. Levels (competely unknown, already seen once, familiar, know) can be marked by the user.
 - **WRITE**, repeat words and phrases, type in missing words, type complete phrases and percentage of wrong typed characters displays the success rate
-- 
+- **Google Translate** Open new Window with URL, example translate.google.com/?sl=ru&tl=de&text=беднякам&op=translate
