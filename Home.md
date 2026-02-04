@@ -46,3 +46,9 @@ According to this structure the tables will be created.
 - ... many many details
 - Known Words and how many of them are inside the 2000 and 5000 and 10000 most common words of the language you learn
 - 
+
+# Export
+- as JSON, with Media Files in one Zip
+
+# Import
+- from URL, example from Github Repo, or Website
