@@ -35,6 +35,8 @@ IF a **difficult word** is a **very frequent word**, according to Zipf's law, th
 
 HELPING to learn a word faster is done by embedding the word into branches of the story, into guess games more frequently, into typing and other modes for learning.
 
+It will also show you the foreign word and all similar words according to the same word translated in your language.
+
 The user can mark words himself as extremely difficult, if they are repeatedly forgotten and ask to force them to be repeated.
 
 Each word has characters, these allow us to give the student the possibility to write it or click the parts of the word, character by character, in order to learn it like a game.
