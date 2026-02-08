@@ -31,7 +31,7 @@ Reading a sentence gives you the opportunity to mark single words as (1) COMPLET
 
 Marking words has consequences. They receive points with time markers, so algorithms are able to identify difficult words.
 
-IF a difficult word is a very frequent word, according to Zipf's law, then the app helps you to learn it more frequently.
+IF a **difficult word** is a **very frequent word**, according to Zipf's law, then the app helps you to learn it more frequently.
 
 HELPING to learn a word faster is done by embedding the word into branches of the story, into guess games more frequently, into typing and other modes for learning.
 
