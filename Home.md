@@ -1,6 +1,12 @@
 # Idea
 Merge LingQ with Anki spaced repetition and Duolingo guessing games into one local server app, driven by Python and Angular.
 
+I experienced that each of these apps lack something crucial.
+
+- Duolingo's game approach lack Anki's spaced repetition algorithm
+- Anki can be boring and you need a very good card deck with audio and images
+- LingQ is perfect for massive input, but it does not help you to learn the few words which repeats frequently in a focused way (this would improve the entire experience a lot)
+
 So you get ...
 
 - massive input through reading
@@ -56,3 +62,4 @@ According to this structure the tables will be created.
 
 # Import
 - from URL, example from Github Repo, or Website
+- spezialized importer for specific websites like Wikipedia and JW.ORG
