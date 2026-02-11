@@ -62,4 +62,4 @@ According to this structure the tables will be created.
 
 # Import
 - from URL, example from Github Repo, or Website
-- spezialized importer for specific websites like Wikipedia and JW.ORG
+- spezialized importer for specific websites like Wikipedia and JW.ORG (personal use only)
