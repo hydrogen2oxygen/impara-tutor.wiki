@@ -11,3 +11,4 @@ openExternal() {
 ````
 # Interesting Links to Libs
 * https://github.com/aerkalov/ebooklib
+* https://docs.sqlalchemy.org/en/20/tutorial/engine.html
