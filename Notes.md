@@ -9,3 +9,5 @@ openExternal() {
   );
 }
 ````
+
+* https://github.com/aerkalov/ebooklib
